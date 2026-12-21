@@ -1,5 +1,6 @@
 {
   "name": "pack",
+  "license": "SEE LICENSE IN LICENSE",
   "version": "1.0.0",
   "scripts": {
     "b": "env-cmd ../ngx/config/prod.ini cross-env OSS=true webpack --progress --hide-modules",
